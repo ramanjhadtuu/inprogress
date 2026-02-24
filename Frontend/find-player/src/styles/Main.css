@@ -1,0 +1,51 @@
+.hero {
+  display: flex;
+  height: 90vh;
+  background-color: white;
+  color: black;
+}
+
+.hero-left {
+  width: 50%;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero-left h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  padding: 12px 25px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.hero-btn:hover {
+  background-color: #333;
+}
+
+.hero-right {
+  width: 50%;
+}
+
+.map {
+  height: 100%;
+  width: 100%;
+}

@@ -1,0 +1,25 @@
+.faq {
+  background-color: black;
+  color: white;
+  padding: 80px;
+}
+
+.faq h1 {
+  margin-bottom: 40px;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+  border-bottom: 1px solid white;
+  padding-bottom: 10px;
+}
+
+.faq-question {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  color: #ccc;
+}
